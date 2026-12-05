@@ -826,6 +826,21 @@ body.lightbox-open{overflow:hidden;}
   }
 }
 
+
+  /* Single-page local-search FAQ: useful answers without creating thin URLs. */
+  .faq-section{padding:76px 0;background:var(--ivory-panel);border-top:1px solid var(--line);}
+  .faq-layout{display:grid;grid-template-columns:1fr;gap:2rem;}
+  @media(min-width:900px){.faq-layout{grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start;}}
+  .faq-intro p:last-child{max-width:38ch;color:var(--text-dim);font-size:.92rem;margin-top:1rem;}
+  .faq-list{border-top:1px solid var(--line);}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:19px 2px;font-weight:600;font-size:.94rem;color:var(--green-deep);}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:1.35rem;font-weight:400;color:var(--gold);flex:0 0 auto;}
+  .faq-item[open] summary::after{content:"−";}
+  .faq-answer{padding:0 2rem 19px 2px;color:var(--text-dim);font-size:.88rem;max-width:68ch;}
+  .faq-answer a{color:var(--green);text-decoration:underline;text-underline-offset:3px;}
+
 </style>
 </head>
 <body>
@@ -1324,6 +1339,40 @@ body.lightbox-open{overflow:hidden;}
   </section>
 
   <!-- BOOK YOUR STAY -->
+
+  <!-- Helpful visitor questions: keeps the site single-page while clarifying local search intent. -->
+  <section class="faq-section" id="faq">
+    <div class="wrap faq-layout">
+      <div class="faq-intro reveal">
+        <p class="section-label">Before You Visit</p>
+        <h2 class="section-title">Frequently asked questions about staying at Malabi</h2>
+        <p>Planning a stay in Lilongwe? Here are a few useful details about Malabi Exclusive Lodge in Area 43. If you need anything else, contact the lodge directly and the team can assist.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>Where is Malabi Exclusive Lodge located?</summary>
+          <div class="faq-answer"><p>Malabi Exclusive Lodge is located at Area 43/528, Alimaunde, in Lilongwe, Malawi, approximately 5 km from the city centre. <a href="#location">View the location and directions</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What types of rooms are available?</summary>
+          <div class="faq-answer"><p>The lodge offers Premium, Executive, Deluxe and Family room categories. You can explore the room details and photographs on this page, then enquire about availability for your preferred dates.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What facilities are available at the lodge?</summary>
+          <div class="faq-answer"><p>Malabi features an outdoor swimming pool, garden, on-site restaurant, Wi-Fi, private parking and air-conditioned rooms. Restaurant and room-service options are also listed among the lodge facilities.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What time are check-in and check-out?</summary>
+          <div class="faq-answer"><p>Check-in is from 12:00 PM and check-out is by 10:00 AM. If you need to discuss a different arrangement, please contact the lodge before your visit.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How can I enquire about a room or make a booking?</summary>
+          <div class="faq-answer"><p>Send an enquiry using the form on this page, or contact the lodge by phone or WhatsApp. The team will confirm room availability and booking details directly with you. <a href="#booking">Send a booking enquiry</a>.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="booking" id="booking">
     <div class="booking-bg"><img src="/assets/images/image-24" alt="Malabi Exclusive Lodge pool" loading="lazy" decoding="async" srcset="/assets/images/optimized/image-24-480.webp 480w, /assets/images/optimized/image-24-768.webp 768w, /assets/images/optimized/image-24-1200.webp 1200w" sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 33vw"></div>
     <div class="wrap booking-inner">
